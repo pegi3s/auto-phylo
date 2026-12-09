@@ -7,6 +7,10 @@ This image facilitates the usage of **auto-phylo**, a pipeline maker for phyloge
 
 # Versions
 
+## v4 - July 2024
+
+The latest version is `v4.0.0` (December 2026).
+
 ## v3 - July 2024
 
 An online manual is available [here](http://evolution6.i3s.up.pt/static/auto-phylo/v3/docs/).

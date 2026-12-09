@@ -1,0 +1,54 @@
+{
+    "Aligned_Analyzer": {
+        "inputs": ["AlignedFASTA"], 
+        "outputs": ["Text"]
+    },
+    "Aligner": {
+        "inputs": ["UnalignedFASTA"], 
+        "outputs": ["AlignedFASTA"]
+    },
+    "Alignment_Refiner": {
+        "inputs": ["AlignedFASTA"], 
+        "outputs": ["AlignedFASTA"]
+    },
+    "Fasta_Processor": {
+        "inputs": ["AnyFASTA"],
+        "outputs": ["SameAsInput"]
+    },
+    "Seq_Analyzer": {
+        "inputs": ["UnalignedFASTA"], 
+        "outputs": ["Text"]
+    },
+    "Seq_Processor": {
+        "inputs": ["UnalignedFASTA"], 
+        "outputs": ["UnalignedFASTA"]
+    },
+    "Seq_Retriever": {
+        "inputs": ["Text"],
+        "outputs": ["UnalignedFASTA"]
+    },
+    "Taxa_Extractor": {
+        "inputs": ["AlignedFASTA", "Newick"], 
+        "outputs": ["UnalignedFASTA"]
+    },
+    "Text_Analyzer": {
+        "inputs": ["Text"],
+        "outputs": ["Text"]
+    },
+    "Tree_Builder": {
+        "inputs": ["AlignedFASTA"], 
+        "outputs": ["Newick"]
+    },
+    "Tree_Collapser": {
+        "inputs": ["Newick"],
+        "outputs": ["ConfigDependent"]
+    },
+    "Tree_Processor": {
+        "inputs": ["Newick"], 
+        "outputs": ["Newick"]
+    },
+    "Tree_Rooter": {
+        "inputs": ["AlignedFASTA", "Newick"], 
+        "outputs": ["Newick"]
+    }
+}
